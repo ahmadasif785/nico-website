@@ -1,0 +1,21 @@
+{
+  "name": "nicohalal-fastfood",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "next": "16.2.3",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "styled-jsx": "^5.1.6"
+  },
+  "devDependencies": {
+    "eslint": "^9.24.0",
+    "eslint-config-next": "16.2.3"
+  }
+}

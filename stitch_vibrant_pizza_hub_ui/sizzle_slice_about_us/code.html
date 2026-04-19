@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us | SIZZLE &amp; SLICE</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "outline": "#787676",
+                    "outline-variant": "#afadac",
+                    "on-error": "#ffefee",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary": "#5c5b5b",
+                    "inverse-primary": "#fe5f00",
+                    "inverse-surface": "#0e0e0e",
+                    "on-primary": "#ffefea",
+                    "background": "#f9f6f5",
+                    "error-container": "#fb5151",
+                    "tertiary-container": "#ff9477",
+                    "surface-container-high": "#e4e2e1",
+                    "on-secondary-fixed": "#3f3f3f",
+                    "tertiary-dim": "#982400",
+                    "on-secondary": "#f5f2f1",
+                    "on-secondary-fixed-variant": "#5c5b5b",
+                    "error": "#b31b25",
+                    "secondary-fixed-dim": "#d6d4d3",
+                    "secondary-fixed": "#e4e2e1",
+                    "tertiary-fixed-dim": "#ff7d5a",
+                    "secondary-dim": "#504f4f",
+                    "primary-dim": "#8d3100",
+                    "primary": "#a13900",
+                    "primary-container": "#ff793e",
+                    "surface-tint": "#a13900",
+                    "surface-bright": "#f9f6f5",
+                    "on-error-container": "#570008",
+                    "primary-fixed-dim": "#fe5f00",
+                    "on-primary-fixed": "#000000",
+                    "surface": "#f9f6f5",
+                    "on-secondary-container": "#525151",
+                    "surface-container-highest": "#dfdcdc",
+                    "primary-fixed": "#ff793e",
+                    "tertiary-fixed": "#ff9477",
+                    "on-primary-container": "#431300",
+                    "tertiary": "#ad2a00",
+                    "secondary-container": "#e4e2e1",
+                    "surface-dim": "#d6d4d3",
+                    "on-tertiary-container": "#611400",
+                    "surface-variant": "#dfdcdc",
+                    "inverse-on-surface": "#9e9c9c",
+                    "on-tertiary-fixed": "#350700",
+                    "surface-container-low": "#f3f0ef",
+                    "on-tertiary-fixed-variant": "#701800",
+                    "on-surface-variant": "#5c5b5b",
+                    "on-tertiary": "#ffefec",
+                    "on-background": "#2f2f2e",
+                    "on-primary-fixed-variant": "#521900",
+                    "on-surface": "#2f2f2e",
+                    "surface-container": "#eae7e7",
+                    "error-dim": "#9f0519"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Epilogue"],
+                    "body": ["Plus Jakarta Sans"],
+                    "label": ["Plus Jakarta Sans"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        h1, h2, h3, .font-headline { font-family: 'Epilogue', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .heat-gradient {
+            background: linear-gradient(135deg, #a13900 0%, #ff793e 100%);
+        }
+        .heat-shadow {
+            box-shadow: 0 12px 32px -8px rgba(161, 57, 0, 0.15);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-[100] bg-[#f9f6f5]/80 backdrop-blur-xl">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-6 py-4">
+<a class="text-2xl font-black italic text-[#a13900] tracking-tight" href="#">SIZZLE &amp; SLICE</a>
+<div class="hidden md:flex items-center space-x-10">
+<a class="text-[#5c5b5b] font-bold uppercase tracking-widest text-xs hover:text-[#ff5f00] transition-colors duration-300" href="#">Menu</a>
+<a class="text-[#a13900] border-b-4 border-[#ff5f00] pb-1 uppercase tracking-widest text-xs" href="#">About</a>
+<a class="text-[#5c5b5b] font-bold uppercase tracking-widest text-xs hover:text-[#ff5f00] transition-colors duration-300" href="#">Locations</a>
+<a class="text-[#5c5b5b] font-bold uppercase tracking-widest text-xs hover:text-[#ff5f00] transition-colors duration-300" href="#">Contact</a>
+</div>
+<button class="heat-gradient text-on-primary px-8 py-3 rounded-full font-headline font-black uppercase tracking-tighter scale-105 active:scale-95 transition-transform heat-shadow">
+                Order Now
+            </button>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative min-h-[819px] flex items-center overflow-hidden bg-surface-container-low px-6">
+<div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-7 z-10">
+<span class="inline-block px-4 py-1 rounded-full bg-primary-container/20 text-primary font-bold tracking-widest text-xs uppercase mb-6">EST. 2024</span>
+<h1 class="text-6xl md:text-8xl font-black text-on-surface tracking-tighter leading-[0.9] mb-8">
+                        THE <span class="text-primary italic">SIZZLE</span><br/>BEHIND THE SLICE
+                    </h1>
+<p class="text-lg md:text-xl text-on-surface-variant max-w-xl leading-relaxed">
+                        We didn't just want to make pizza. We wanted to bottle the raw energy of high-heat cooking and deliver it straight to your doorstep.
+                    </p>
+</div>
+<div class="lg:col-span-5 relative">
+<div class="aspect-square rounded-3xl overflow-hidden heat-shadow rotate-3 scale-110">
+<img class="w-full h-full object-cover" data-alt="Close-up of a bubbling artisan pizza with charred crust and melting mozzarella in a professional wood-fired oven environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPZETSP7WhqVxqMLbi0gYOOr8xHIY_QDk_D67hjpVfoM1glAGjdl9mmqAzdBEwJ1zS6VHs4w-l6JgKurUE4op5NZFfarnrnOOOejXlwYbDGjeyxL4LPraid7_1doF_HOiN-k8wA1iSBAuIH9C8LV9Lb23DFFeBwAZygYyB0ry8xXo8rjjMzAVferqcGaSZI1ePeUKIeNDfQ1-TnuoMIN3Ob5OeQNDL3mhSf7c6oKjHP8ayfYLjuM2ZGBdXIXbAb_1KHAoOQQABt3Y"/>
+</div>
+<div class="absolute -bottom-10 -left-10 w-64 h-64 rounded-2xl overflow-hidden border-8 border-surface z-20 -rotate-6">
+<img class="w-full h-full object-cover" data-alt="Professional chef tossing pizza dough in a modern high-energy kitchen with warm ambient lighting and movement blur" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAegSx-9h-4Q2FpExkFFy1pu3mKLkUFY8qLkkayeUdW9CPmggDseKVSZRBpg3ip29nAuZ6BfGpwgz6Qsss2NJXzbC3VydqlpHP_IfZBS5VVR9WE0npl7H61HWOUcYUjRzJ0PuHvxI7UUGVvGRouO-K_JEY32_gi4CzAyJyS-R1pNUf8q3UHHqCs9HlfYJ47-n7NqweuHj5LlSNDQ6BZI5lv1uy9t7FkZz3mNWAbY-vaNdg8K87VgGsiRXiQuApM80fNZvRZOgcQky0"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Our Story / Values - Bento Grid -->
+<section class="py-24 px-6 bg-surface">
+<div class="max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-6 h-auto md:h-[600px]">
+<!-- Bento Item 1 -->
+<div class="md:col-span-2 md:row-span-2 bg-surface-container-lowest rounded-3xl p-10 flex flex-col justify-between group overflow-hidden relative">
+<div class="z-10">
+<h3 class="text-4xl font-black tracking-tighter mb-4 uppercase">Born in the Heat</h3>
+<p class="text-on-surface-variant leading-relaxed text-lg">
+                                Our journey started with a simple observation: most pizza loses its soul the moment it leaves the oven. We obsessed over the science of heat retention and the art of the perfect char until SIZZLE &amp; SLICE was born.
+                            </p>
+</div>
+<div class="mt-8 z-10">
+<span class="text-primary font-black text-6xl italic opacity-20">450°C</span>
+</div>
+<div class="absolute right-0 bottom-0 w-1/2 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-[200px]" data-weight="fill">local_fire_department</span>
+</div>
+</div>
+<!-- Bento Item 2 -->
+<div class="md:col-span-2 bg-tertiary-container rounded-3xl p-10 flex items-center justify-center relative overflow-hidden group">
+<img class="absolute inset-0 w-full h-full object-cover opacity-40 group-hover:scale-105 transition-transform duration-700" data-alt="Flat lay of fresh organic ingredients: vibrant red tomatoes, fresh basil leaves, and cracked peppercorns on a light stone surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAplPh1G8P6RIEHG4oBSHFcVLB6YQx-lHFEi4cIub0OKj14CNQhIDpcMBE4lFh-D82DxDJO1ESAlWzSJIRqhqDqLyA_Uqk6cybGXbJzwFMK-A43y2KA26nvG6VitCU6SOvGSueYocy_R_FoQ52YcSvVmWYTMZTZyEqRNuZmvQubPBCCCXtu0NE_MYojI5Owf4b_RBu26cDGTSZE858mrDEZTI3qZkul5RdsXXEBrn0sv8iy4e7WKhwd0O-F21a7qSZwXRdCeXnRck4"/>
+<h3 class="text-4xl font-black text-on-tertiary-container z-10 text-center tracking-tighter uppercase">Freshness<br/>Redefined</h3>
+</div>
+<!-- Bento Item 3 -->
+<div class="md:col-span-1 bg-surface-container-high rounded-3xl p-8 flex flex-col justify-center text-center">
+<span class="material-symbols-outlined text-primary text-5xl mb-4">bolt</span>
+<h4 class="font-headline font-black text-xl uppercase tracking-tighter">Fast Fire</h4>
+<p class="text-sm text-on-secondary-fixed-variant mt-2">60 seconds is all it takes for perfection.</p>
+</div>
+<!-- Bento Item 4 -->
+<div class="md:col-span-1 heat-gradient rounded-3xl p-8 flex flex-col justify-center text-center text-on-primary">
+<span class="material-symbols-outlined text-5xl mb-4" data-weight="fill">restaurant</span>
+<h4 class="font-headline font-black text-xl uppercase tracking-tighter">Pure Craft</h4>
+<p class="text-sm opacity-90 mt-2">Hand-stretched, stone-baked, zero shortcuts.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Our Kitchen Section -->
+<section class="py-24 px-6 bg-surface-container-low overflow-hidden">
+<div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16">
+<div class="w-full md:w-1/2 order-2 md:order-1">
+<div class="relative">
+<div class="rounded-3xl overflow-hidden aspect-[4/5] heat-shadow">
+<img class="w-full h-full object-cover" data-alt="Interior of a modern industrial kitchen with stainless steel surfaces, glowing wood-fired ovens, and professional staff in action" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLLpr_VJAA6PWg49pQwBEs0o2KHwC1WlsE6hmpqaLJmiQEhDoeedMMmx8Om4K4wLkxAGZ7ubMMPzk9CBnaa2sp0qbsklxeapQRuEnYLGXZXHF7Ayd35m_ntNqKLbIdnGZokZ3DQisewrMpy_CNde51KDaL_rZk5X4lWgzeyOahCceeu0K634iCPWzh15DyqSvTV6IbonSs2wZ0uiZAB7Op6QvVzTKA46gDFVDzUgAaQ9_2NZic2-ebDaJIqRgjKALATpVfqnYNwpQ"/>
+</div>
+<div class="absolute -right-8 top-1/2 -translate-y-1/2 bg-surface-container-lowest p-6 rounded-2xl heat-shadow hidden lg:block">
+<div class="flex items-center gap-4 mb-2">
+<span class="w-3 h-3 rounded-full bg-primary animate-pulse"></span>
+<span class="font-bold text-xs uppercase tracking-widest">Live Kitchen Status</span>
+</div>
+<p class="font-headline font-black text-2xl tracking-tighter text-primary">ALL BURNERS GOING</p>
+</div>
+</div>
+</div>
+<div class="w-full md:w-1/2 order-1 md:order-2">
+<h2 class="text-5xl md:text-6xl font-black tracking-tighter leading-[0.9] mb-8 uppercase">
+                        OUR KITCHEN,<br/><span class="text-primary">YOUR ARENA.</span>
+</h2>
+<div class="space-y-8">
+<div class="flex gap-6">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-primary-container/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">oven_gen</span>
+</div>
+<div>
+<h4 class="font-headline font-black text-xl uppercase mb-2">Dual-Heat Technology</h4>
+<p class="text-on-surface-variant">We utilize a proprietary oven system that blasts the crust from below while radiating intense heat from above for a perfect melt.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="flex-shrink-0 w-12 h-12 rounded-full bg-primary-container/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">eco</span>
+</div>
+<div>
+<h4 class="font-headline font-black text-xl uppercase mb-2">Hyper-Local Sourcing</h4>
+<p class="text-on-surface-variant">Our mozzarella arrives daily from local dairies, and our flour is milled specifically for high-heat caramelization.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Team / Energy Section -->
+<section class="py-24 px-6 bg-surface">
+<div class="max-w-7xl mx-auto text-center mb-16">
+<h2 class="text-5xl md:text-7xl font-black tracking-tighter uppercase mb-4">MEET THE <span class="text-primary">HEATERS</span></h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto text-lg">The crew that keeps the fires burning 24/7.</p>
+</div>
+<div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Team Member 1 -->
+<div class="group">
+<div class="aspect-square rounded-3xl overflow-hidden mb-6 relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Portrait of a young confident chef wearing a modern black apron in a stylish urban restaurant setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAcDuBC73psK2oGde20oF-s58LzKsY7HRV-4Swe1k7xv9d7OK_dOCOpxZTLDmx6WU0okUYmcDEzncPEp8h69MREOd85GgqqyRWv_8-vXTtDRjJTryeCIZm6im3saVfDIpjnAQY3dUTp7NI6F8RLGivHTu3noNO0rC9urSPbSk0o8sZJG_i-DlbJjYLJPFI8tFXeantimwWoIwuXYSex4GL7HKN1bluAP_bh1YeIcdL3rzfFslKiRDrmXM3sM6Hv_4y8ntmTsDN2-EI"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<h4 class="font-headline font-black text-2xl uppercase tracking-tighter">MARCUS V.</h4>
+<p class="text-primary font-bold text-xs uppercase tracking-widest">Head of Sizzle</p>
+</div>
+<!-- Team Member 2 -->
+<div class="group">
+<div class="aspect-square rounded-3xl overflow-hidden mb-6 relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Portrait of a smiling female baker with flour on her apron in a rustic-modern bakery environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrCfbPpVm3YO8VFLjCB0no6Tby0wmixODy-VSSWEfRncQ6-LHHRZjMIKp72j0spOmdjGeI8dNPsIpAh4ZFVXuZzSw_b3Bu1aC2SaG3UNcNP05s8w8d6KZ10dnIbo1_VwQ5HwYg9M-Pj22Xckv8I-70iRXd55QL6C5TdzRAnscG77ayEYgqe62OifjJEtoliICcU0f2IfX_eLmqqVqAwMs07rFg38r5Q_XIhUfh3TjWwu9UNJVkVh2Z-cjdoXugOLiMAcUCcHLag0Q"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<h4 class="font-headline font-black text-2xl uppercase tracking-tighter">SARAH L.</h4>
+<p class="text-primary font-bold text-xs uppercase tracking-widest">Dough Specialist</p>
+</div>
+<!-- Team Member 3 -->
+<div class="group">
+<div class="aspect-square rounded-3xl overflow-hidden mb-6 relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Professional man with tattoos preparing ingredients in a high-end food truck setting with vibrant lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAubNiNWNMtH5tKPrfw9dKy9Of99UJNR94MaipqoKvH2xxsWLGyi99FvNXgKZHHZAccA8XGTt7jnT47Kdf2PbHFp_7fFxD-Yoos9gBg7JFGdrpoqnjqaJwWRyMncdQ2u7m0676a_53nz_1MdO_uDtbaCCJkpwoCBuVTtEhEoVhIRsBlQ8Y1FmLhTFpctilYGap1qEqODP4Gs3pJt9AsWJTNbMmTWRQnMA-OzQa0wL_rl-mOtyYSsWLUkOH-rjhgLuIpd2mvaT7iBGc"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<h4 class="font-headline font-black text-2xl uppercase tracking-tighter">JAXSON R.</h4>
+<p class="text-primary font-bold text-xs uppercase tracking-widest">Fire Master</p>
+</div>
+<!-- Team Member 4 -->
+<div class="group">
+<div class="aspect-square rounded-3xl overflow-hidden mb-6 relative">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-500" data-alt="Young energetic woman in chef uniform laughing in a bright professional kitchen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDS6BUS2aek8tOtloMKu3k8G8WbtCYKiqXcUSbAETguzRwtovHt-IOJMumEZSwiFS-Cd6F1Qscd7Q7dRYSwuXmFk8i2MPPZB_045w4ZFwJuTo-qAAIRgjtNTvgVpESjQypJEjLGo5dQLuxaz4l-lMH8mbu2DKg6WVMh13i9vjc5ivVcFsnAS_c0RhMozptIAqUAP0gUIRhj7E4Sf7w2rMl_mw-kj4M04ooylJNwLSHCdcWQwbSh_qePYdjETJEOWTcZITBfrjEORdQ"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<h4 class="font-headline font-black text-2xl uppercase tracking-tighter">ELENA K.</h4>
+<p class="text-primary font-bold text-xs uppercase tracking-widest">Flavor Engineer</p>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-24 px-6">
+<div class="max-w-7xl mx-auto heat-gradient rounded-[40px] p-12 md:p-24 text-center text-on-primary relative overflow-hidden">
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<div class="grid grid-cols-6 gap-4 rotate-12 scale-150">
+<span class="material-symbols-outlined text-8xl" data-weight="fill">local_pizza</span>
+<span class="material-symbols-outlined text-8xl" data-weight="fill">local_fire_department</span>
+<span class="material-symbols-outlined text-8xl" data-weight="fill">restaurant</span>
+<span class="material-symbols-outlined text-8xl" data-weight="fill">local_pizza</span>
+<span class="material-symbols-outlined text-8xl" data-weight="fill">local_fire_department</span>
+<span class="material-symbols-outlined text-8xl" data-weight="fill">restaurant</span>
+</div>
+</div>
+<div class="relative z-10">
+<h2 class="text-5xl md:text-8xl font-black tracking-tighter uppercase mb-8 leading-[0.85]">READY TO TASTE<br/>THE HEAT?</h2>
+<div class="flex flex-col md:flex-row items-center justify-center gap-6">
+<button class="bg-surface-container-lowest text-primary px-12 py-5 rounded-full font-headline font-black uppercase text-xl scale-105 active:scale-95 transition-transform heat-shadow">
+                            Order For Pickup
+                        </button>
+<button class="border-2 border-white/30 text-white px-12 py-5 rounded-full font-headline font-black uppercase text-xl hover:bg-white/10 transition-colors">
+                            Find a Location
+                        </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#2f2f2e] text-[#ff793e] w-full py-12 px-8 border-t-0">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-7xl mx-auto">
+<div class="flex flex-col">
+<div class="text-3xl font-black text-[#ffffff] mb-4">SIZZLE &amp; SLICE</div>
+<p class="text-[#afadac] font-['Plus_Jakarta_Sans'] text-sm uppercase tracking-widest mb-6 max-w-xs">
+                    Redefining the pizza experience with high-heat precision and artisanal soul.
+                </p>
+<div class="flex gap-4">
+<a class="text-white opacity-80 hover:opacity-100 transition-opacity hover:text-[#ff5f00]" href="#"><span class="material-symbols-outlined">social_leaderboard</span></a>
+<a class="text-white opacity-80 hover:opacity-100 transition-opacity hover:text-[#ff5f00]" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-white opacity-80 hover:opacity-100 transition-opacity hover:text-[#ff5f00]" href="#"><span class="material-symbols-outlined">chat</span></a>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div class="flex flex-col gap-4">
+<span class="text-white font-bold uppercase text-xs tracking-[0.2em] mb-2">Company</span>
+<a class="text-[#afadac] font-['Plus_Jakarta_Sans'] text-sm uppercase tracking-widest hover:text-[#ff5f00] underline decoration-2 underline-offset-4 transition-all" href="#">About Us</a>
+<a class="text-[#afadac] font-['Plus_Jakarta_Sans'] text-sm uppercase tracking-widest hover:text-[#ff5f00] underline decoration-2 underline-offset-4 transition-all" href="#">Careers</a>
+<a class="text-[#afadac] font-['Plus_Jakarta_Sans'] text-sm uppercase tracking-widest hover:text-[#ff5f00] underline decoration-2 underline-offset-4 transition-all" href="#">Contact</a>
+</div>
+<div class="flex flex-col gap-4">
+<span class="text-white font-bold uppercase text-xs tracking-[0.2em] mb-2">Legal</span>
+<a class="text-[#afadac] font-['Plus_Jakarta_Sans'] text-sm uppercase tracking-widest hover:text-[#ff5f00] underline decoration-2 underline-offset-4 transition-all" href="#">Privacy Policy</a>
+<a class="text-[#afadac] font-['Plus_Jakarta_Sans'] text-sm uppercase tracking-widest hover:text-[#ff5f00] underline decoration-2 underline-offset-4 transition-all" href="#">Terms of Service</a>
+<a class="text-[#afadac] font-['Plus_Jakarta_Sans'] text-sm uppercase tracking-widest hover:text-[#ff5f00] underline decoration-2 underline-offset-4 transition-all" href="#">Nutrition Info</a>
+</div>
+</div>
+<div class="flex flex-col justify-between">
+<div>
+<span class="text-white font-bold uppercase text-xs tracking-[0.2em] mb-4 block">Newsletter</span>
+<div class="flex bg-white/5 rounded-full p-1 border border-white/10">
+<input class="bg-transparent border-none focus:ring-0 text-white text-xs px-4 w-full" placeholder="YOUR EMAIL" type="email"/>
+<button class="bg-[#ff793e] text-[#2f2f2e] px-4 py-2 rounded-full font-bold text-xs uppercase">Join</button>
+</div>
+</div>
+<p class="text-[#afadac] font-['Plus_Jakarta_Sans'] text-[10px] uppercase tracking-widest mt-8">
+                    © 2024 SIZZLE &amp; SLICE. ALL HEAT. NO FILLER.
+                </p>
+</div>
+</div>
+</footer>
+</body></html>

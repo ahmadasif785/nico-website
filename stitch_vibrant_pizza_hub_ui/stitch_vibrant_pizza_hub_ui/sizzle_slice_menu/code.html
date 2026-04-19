@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Menu | SIZZLE &amp; SLICE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;800;900&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#787676",
+                        "outline-variant": "#afadac",
+                        "on-error": "#ffefee",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#5c5b5b",
+                        "inverse-primary": "#fe5f00",
+                        "inverse-surface": "#0e0e0e",
+                        "on-primary": "#ffefea",
+                        "background": "#f9f6f5",
+                        "error-container": "#fb5151",
+                        "tertiary-container": "#ff9477",
+                        "surface-container-high": "#e4e2e1",
+                        "on-secondary-fixed": "#3f3f3f",
+                        "tertiary-dim": "#982400",
+                        "on-secondary": "#f5f2f1",
+                        "on-secondary-fixed-variant": "#5c5b5b",
+                        "error": "#b31b25",
+                        "secondary-fixed-dim": "#d6d4d3",
+                        "secondary-fixed": "#e4e2e1",
+                        "tertiary-fixed-dim": "#ff7d5a",
+                        "secondary-dim": "#504f4f",
+                        "primary-dim": "#8d3100",
+                        "primary": "#a13900",
+                        "primary-container": "#ff793e",
+                        "surface-tint": "#a13900",
+                        "surface-bright": "#f9f6f5",
+                        "on-error-container": "#570008",
+                        "primary-fixed-dim": "#fe5f00",
+                        "on-primary-fixed": "#000000",
+                        "surface": "#f9f6f5",
+                        "on-secondary-container": "#525151",
+                        "surface-container-highest": "#dfdcdc",
+                        "primary-fixed": "#ff793e",
+                        "tertiary-fixed": "#ff9477",
+                        "on-primary-container": "#431300",
+                        "tertiary": "#ad2a00",
+                        "secondary-container": "#e4e2e1",
+                        "surface-dim": "#d6d4d3",
+                        "on-tertiary-container": "#611400",
+                        "surface-variant": "#dfdcdc",
+                        "inverse-on-surface": "#9e9c9c",
+                        "on-tertiary-fixed": "#350700",
+                        "surface-container-low": "#f3f0ef",
+                        "on-tertiary-fixed-variant": "#701800",
+                        "on-surface-variant": "#5c5b5b",
+                        "on-tertiary": "#ffefec",
+                        "on-background": "#2f2f2e",
+                        "on-primary-fixed-variant": "#521900",
+                        "on-surface": "#2f2f2e",
+                        "surface-container": "#eae7e7",
+                        "error-dim": "#9f0519"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Epilogue"],
+                        "body": ["Plus Jakarta Sans"],
+                        "label": ["Plus Jakarta Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .heat-shadow {
+            box-shadow: 0 12px 32px -8px rgba(161, 57, 0, 0.08);
+        }
+        .glass-nav {
+            background: rgba(249, 246, 245, 0.8);
+            backdrop-filter: blur(20px);
+        }
+        .asymmetric-grid {
+            grid-template-columns: 1.2fr 1fr;
+        }
+        @media (max-width: 768px) {
+            .asymmetric-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body class="bg-surface font-body text-on-surface antialiased">
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full z-[100] bg-[#f9f6f5]/80 dark:bg-[#2f2f2e]/80 backdrop-blur-xl">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-6 py-4">
+<a class="text-2xl font-black italic text-[#a13900] dark:text-[#ff793e] tracking-tight font-headline" href="/">SIZZLE &amp; SLICE</a>
+<!-- Web Navigation Links -->
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-[#a13900] border-b-4 border-[#ff5f00] pb-1 font-headline font-black tracking-tighter uppercase" href="#">Menu</a>
+<a class="text-[#5c5b5b] font-bold uppercase tracking-widest text-xs hover:text-[#ff5f00] transition-colors duration-300" href="#">About</a>
+<a class="text-[#5c5b5b] font-bold uppercase tracking-widest text-xs hover:text-[#ff5f00] transition-colors duration-300" href="#">Locations</a>
+<a class="text-[#5c5b5b] font-bold uppercase tracking-widest text-xs hover:text-[#ff5f00] transition-colors duration-300" href="#">Contact</a>
+</div>
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary font-headline font-black px-8 py-3 rounded-full hover:scale-105 active:scale-95 transition-transform uppercase tracking-tighter">
+                Order Now
+            </button>
+</div>
+</nav>
+<main class="pt-24 pb-32">
+<!-- Hero Section / Category Selection -->
+<header class="max-w-7xl mx-auto px-6 mb-16">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-8">
+<div>
+<span class="text-primary font-headline font-black uppercase tracking-widest text-sm mb-2 block">Our Kitchen</span>
+<h1 class="text-6xl md:text-8xl font-headline font-black tracking-tighter text-on-surface mb-6 leading-[0.9]">THE<br/>MENU.</h1>
+</div>
+<div class="flex flex-wrap gap-3">
+<button class="bg-primary text-on-primary px-8 py-3 rounded-full font-headline font-bold uppercase tracking-widest text-xs transition-all shadow-lg shadow-primary/10">Pizza</button>
+<button class="bg-secondary-container text-on-secondary-container px-8 py-3 rounded-full font-headline font-bold uppercase tracking-widest text-xs hover:bg-surface-container-high transition-all">Burgers</button>
+<button class="bg-secondary-container text-on-secondary-container px-8 py-3 rounded-full font-headline font-bold uppercase tracking-widest text-xs hover:bg-surface-container-high transition-all">Sides</button>
+<button class="bg-secondary-container text-on-secondary-container px-8 py-3 rounded-full font-headline font-bold uppercase tracking-widest text-xs hover:bg-surface-container-high transition-all">Drinks</button>
+</div>
+</div>
+</header>
+<!-- Menu Section: Pizza -->
+<section class="max-w-7xl mx-auto px-6 mb-24">
+<div class="flex items-center gap-4 mb-12">
+<h2 class="text-4xl font-headline font-black uppercase tracking-tighter italic">Wood-Fired Pizza</h2>
+<div class="h-[2px] flex-grow bg-surface-container-high"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+<!-- Card 1 -->
+<div class="group relative bg-surface-container-lowest rounded-xl overflow-visible transition-all hover:translate-y-[-4px] heat-shadow">
+<div class="h-64 overflow-hidden rounded-t-xl mb-6 -mt-6 mx-4 shadow-xl">
+<img alt="Pepperoni Pizza" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Close-up of a wood-fired pepperoni pizza with bubbling mozzarella and charred crust on a rustic wooden board" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiy1kz8gpbHLfmx3OXXqzAinkyuN29nRQp3FKUjjZXOC0HILcaAA3KKyjUE3DZf4TFH2L0UD23wTf5YRZJ_YNqwitj17C_2RyurVV0mdNTH2fQdrKq7V8MHu4KXEHHeMIP5IA8C1g18dcjTSdgD4_f6iDOKUhZoZmWJBJ_qE2HUswSlkwIIYG9zr1jv8M3I8oVc1dGzqo_HZ5oD_WFQjbhD6WyT78W9pf8E2RYLEMkcwNa1CE4aazZmmLvCvnIfCQIaf05IDMIGOI"/>
+</div>
+<div class="p-6 pt-2">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-2xl font-headline font-black tracking-tight leading-none">THE SMOKE SHOW</h3>
+<span class="text-primary font-headline font-black">$18.00</span>
+</div>
+<p class="text-on-surface-variant text-sm mb-6 leading-relaxed">Artisan pepperoni, smoked provolone, hot honey drizzle, and fresh basil on a 48-hour fermented crust.</p>
+<button class="w-full flex items-center justify-center gap-2 py-4 bg-surface-container-high text-on-surface font-headline font-bold uppercase tracking-widest text-xs rounded-full hover:bg-primary hover:text-white transition-all group-hover:bg-primary-container group-hover:text-on-primary-container">
+<span class="material-symbols-outlined text-lg">add_shopping_cart</span>
+                            Add to Board
+                        </button>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group relative bg-surface-container-lowest rounded-xl overflow-visible transition-all hover:translate-y-[-4px] heat-shadow">
+<div class="h-64 overflow-hidden rounded-t-xl mb-6 -mt-6 mx-4 shadow-xl">
+<img alt="Margherita Pizza" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Neapolitan Margherita pizza with vibrant tomato sauce, fresh buffalo mozzarella pearls, and bright green basil leaves" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtmGV6z3cgaw0itNxlj_NkB4PTb2_oX5Nw-kRC4TRlizrTNGt1ioKWUo4pbFunU8EIO0zT_4X3OEdVy4biUfSH9ftZhU1a5T5GY17MGALgAH_GLwm0SHaDkSYm4rkmkZtLM2qHJ3QqKOWDjWp_nM0FypLwDVeZ-V9A5HEaqvXMAnW88o7jRlTpTWBQAUQI45yrrHqXpo4M7mJc2zPGmr2tqjOsdGvELmz4V1DY9GzusbHkxO3fSVRJKEmIqpI7xxeMzh1_ZLMH4Ys"/>
+</div>
+<div class="p-6 pt-2">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-2xl font-headline font-black tracking-tight leading-none">CLASSIC SLICE</h3>
+<span class="text-primary font-headline font-black">$14.00</span>
+</div>
+<p class="text-on-surface-variant text-sm mb-6 leading-relaxed">Buffalo mozzarella, San Marzano tomatoes, sea salt, and extra virgin olive oil. Simplicity perfected.</p>
+<button class="w-full flex items-center justify-center gap-2 py-4 bg-surface-container-high text-on-surface font-headline font-bold uppercase tracking-widest text-xs rounded-full hover:bg-primary hover:text-white transition-all group-hover:bg-primary-container group-hover:text-on-primary-container">
+<span class="material-symbols-outlined text-lg">add_shopping_cart</span>
+                            Add to Board
+                        </button>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group relative bg-surface-container-lowest rounded-xl overflow-visible transition-all hover:translate-y-[-4px] heat-shadow">
+<div class="h-64 overflow-hidden rounded-t-xl mb-6 -mt-6 mx-4 shadow-xl">
+<img alt="Veggie Pizza" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Gourmet vegetable pizza topped with roasted peppers, artichokes, kalamata olives, and feta cheese over a pesto base" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2dItVtQsigDJAblbBolTRnTznWgBeBJ3yYQ3Qr7Po76zSX2OdjuccVxsqsrmxoZXINR-NBhZnjc8zTRoIeH4n_hCitmVMwZ6tQUcRFFO2o2TdJkN7L-0tgiS0aO5C85gk3tfJ1jw3Rpep9VJF0nwGzNRGz2BoySxXsbVBEKpc2mKzcWTydJqzervpfONRieeFzegSCi0JWIWgmcCRKYsiTa1467JkinHL1Z1sZz97C81nJMpOkLKNQzYy8q5JaWY1GSfJ61sqnPE"/>
+</div>
+<div class="p-6 pt-2">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-2xl font-headline font-black tracking-tight leading-none">THE GARDEN BURN</h3>
+<span class="text-primary font-headline font-black">$16.00</span>
+</div>
+<p class="text-on-surface-variant text-sm mb-6 leading-relaxed">Roasted red peppers, blackened kale, goat cheese, and balsamic reduction on a charcoal-infused dough.</p>
+<button class="w-full flex items-center justify-center gap-2 py-4 bg-surface-container-high text-on-surface font-headline font-bold uppercase tracking-widest text-xs rounded-full hover:bg-primary hover:text-white transition-all group-hover:bg-primary-container group-hover:text-on-primary-container">
+<span class="material-symbols-outlined text-lg">add_shopping_cart</span>
+                            Add to Board
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Menu Section: Burgers (Asymmetric Bento Style) -->
+<section class="max-w-7xl mx-auto px-6 mb-24">
+<div class="flex items-center gap-4 mb-12">
+<h2 class="text-4xl font-headline font-black uppercase tracking-tighter italic">Smashed Burgers</h2>
+<div class="h-[2px] flex-grow bg-surface-container-high"></div>
+</div>
+<div class="grid asymmetric-grid gap-8">
+<!-- Large Featured Burger -->
+<div class="bg-surface-container-low rounded-xl p-8 flex flex-col md:flex-row gap-8 items-center border border-white/50">
+<div class="w-full md:w-1/2">
+<img alt="Triple Burger" class="w-full h-72 object-cover rounded-xl shadow-2xl" data-alt="Extreme close-up of a triple-stacked smashed burger with melting cheddar, caramelized onions, and secret sauce on a brioche bun" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMbGhNst9pXa1numtlJCiXWh1D8pYri6z8D2c2k2XF50C41lQpGhAuH0Igl4bpp_jmARNUeAKZrnR1MRLf7Bo6asndByOP79ioLnARu6PGB7qhFWULidL-zMJ9clrasCCi4n-5gm0q8U-17nFjclBY4AIIr8wHzMyuPlPwD7VYkSwLYFhElqcu5mTdhUCY1Avj403_XvCCFzIlj-PrVkveXnDulEJGd9gblRDl89W1upvZsZFwgcHNjlPlPTfEEAMiVVyAC8MVarc"/>
+</div>
+<div class="w-full md:w-1/2">
+<div class="flex items-center gap-2 mb-4">
+<span class="bg-primary text-on-primary text-[10px] font-black uppercase tracking-widest px-2 py-1 rounded">Bestseller</span>
+<span class="text-primary font-headline font-black">$22.00</span>
+</div>
+<h3 class="text-4xl font-headline font-black tracking-tighter mb-4 leading-none">THE TRIPLE THREAT</h3>
+<p class="text-on-surface-variant mb-6">Three wagyu patties, triple-melted aged cheddar, charred onions, and our signature 'Sizzle Sauce' on a buttered brioche.</p>
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary font-headline font-black px-8 py-3 rounded-full hover:scale-105 active:scale-95 transition-transform uppercase tracking-tighter text-sm">
+                            Add to Cart
+                        </button>
+</div>
+</div>
+<!-- Column of 2 smaller items -->
+<div class="grid grid-rows-2 gap-8">
+<div class="bg-surface-container-lowest rounded-xl p-6 flex gap-6 items-center heat-shadow">
+<img alt="Spicy Burger" class="w-24 h-24 object-cover rounded-lg" data-alt="Gourmet spicy chicken burger with crunchy coleslaw and jalapeño slices dripping with spicy mayo" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnhB7XBBBUMHS1rD_7nKrQHwE2mgfhG2SsDfuyiTpzByfaYTLPFD34MbGDcWKW63saIEJy8AYjlp_FTkr6vEjA_L4nlrsyvYOQnLLkk9Lt0q4fhTMvO7ZXaP-WfmsWQ1I2HU7NUxsaSDECVgTMwzg_O_GfU9pv2j2G-8LxJJzrOpeoVvcCskKae9cRTawQVi7yeYeItmhfXZeWC7yfPcfCFjlZ5L1A1W_lDuCnNcqQnUDstrVNZ08G8h4T_VeCEVmmoR4FazNUQKs"/>
+<div>
+<h4 class="text-xl font-headline font-black tracking-tight">KINETIC CHICKEN</h4>
+<p class="text-xs text-on-surface-variant mb-2">Ghost pepper heat, slaw, pickles.</p>
+<span class="text-primary font-headline font-black">$12.50</span>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-6 flex gap-6 items-center heat-shadow">
+<img alt="Truffle Burger" class="w-24 h-24 object-cover rounded-lg" data-alt="Sleek gourmet cheeseburger with truffle oil glaze and crispy onion straws on a dark marble surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDml_8gcEjwycP46uuorq2OpQfXz8Jd4995HLyy7TIKbmQ-VAP9wMGim4aJgWiLM52FHea1zBXO3HlEphEDz2LB1UjaHE8usw_7VPwdPWQWl97tJd1AKt1aQE3B7-AhzzDAm4T_Ab8141EWEGs-BFjq5_8uViiMdcd9z8TyT4iDudhGLH40KIIjoPO9cvNQCWbNUGjVssVrWTngD6pyGzfJRVhO0XPP36CmU5DAy69hIm1RBkFKKRgrN28J-KmF3Pm2XP0_kMidyPQ"/>
+<div>
+<h4 class="text-xl font-headline font-black tracking-tight">TRUFFLE TREMOR</h4>
+<p class="text-xs text-on-surface-variant mb-2">Truffle aioli, wild mushrooms.</p>
+<span class="text-primary font-headline font-black">$15.50</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Drinks Section -->
+<section class="max-w-7xl mx-auto px-6">
+<div class="flex items-center gap-4 mb-12">
+<h2 class="text-4xl font-headline font-black uppercase tracking-tighter italic">Liquid Cool</h2>
+<div class="h-[2px] flex-grow bg-surface-container-high"></div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+<div class="text-center group">
+<div class="aspect-square bg-surface-container rounded-full overflow-hidden mb-4 group-hover:scale-105 transition-transform">
+<img alt="Milkshake" class="w-full h-full object-cover" data-alt="Thick chocolate milkshake with whipped cream and caramel drizzle in a tall vintage glass" src="https://lh3.googleusercontent.com/aida-public/AB6AXuApliDaBP1Gy3_GZSufKm5yC_SREIsRpty2_7JJ1PeXtkC3JiarnsLpdkQd5O1xgXRcHRy7bMJ1b8UV2m_cHOwDhk4Q3K6BvcqCj9iyINujTLI4OmoLwRK-ZDCcgFKDlwS95PWwHtZ6PEpfBVHdGoOZpchLq-Wl_ZUAboEtixED5mFZQui7d1jkfj04nwLX46ArDLZBr9WIvYLbhxFkTIDddmtNt41yzWpO7Q-HR0pu60YpdrYBIiC_IiO-evcgesGieiYyJWX3KqU"/>
+</div>
+<h4 class="font-headline font-black uppercase tracking-tighter">Biscoff Shake</h4>
+<p class="text-primary font-black">$7.00</p>
+</div>
+<div class="text-center group">
+<div class="aspect-square bg-surface-container rounded-full overflow-hidden mb-4 group-hover:scale-105 transition-transform">
+<img alt="Cocktail" class="w-full h-full object-cover" data-alt="Refreshing orange citrus mocktail with ice and mint sprig in a crystal glass with sunlight refraction" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDMNyCSFkG3YKsyHM7tZxLPNV145qKoVF429AwDiddeq5tvJkeVpPHZPRjooiu5smI1eLSPzPdfrjKVMVwMWRnnRgvqtfBzLoIDybFY-v0lLybEqiJUgbs0hzMthn8j_qE-T99Jn8dTjmP1_GSIemWhkhsl1_MMiOE7F6GizYoRLIpbHUoNu6QRtuIfJEepvD9b97NFOTbiKkrOJrFLXlmszYxKhLEjEfBF4O7gGpa9p8dyDLbSRDHu1nHVzsOhjRiZ4w72spJUoag"/>
+</div>
+<h4 class="font-headline font-black uppercase tracking-tighter">Heatwave Cooler</h4>
+<p class="text-primary font-black">$6.00</p>
+</div>
+<div class="text-center group">
+<div class="aspect-square bg-surface-container rounded-full overflow-hidden mb-4 group-hover:scale-105 transition-transform">
+<img alt="Coffee" class="w-full h-full object-cover" data-alt="Iced latte with layered coffee and milk in a modern minimal glass with condensation droplets" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD85t6bKcmrUXj4oLgkkSMeciq1jAe35F0-GjR105bQK_KfxcJj3Uv-I84KTizyw7rKAscH3qgPkFiSgXzisGS2B3oP1RSDSJ55jBz1U58YTTjHrHwymJKdmjV15t1--eKs76RHxAIbWJbSka7pT5EHn8ozkA6ZEtgNGP0hncxLJFDp-bII494sHsZTb0KY3uPZUsE2H2cocPK--Ql5YFIzLaLtx4EbRSXYpqYgtushfe2fq0Xe3CqynyJzfGMDT1umQEBnl3t8_Kg"/>
+</div>
+<h4 class="font-headline font-black uppercase tracking-tighter">Nitro Brew</h4>
+<p class="text-primary font-black">$5.50</p>
+</div>
+<div class="text-center group">
+<div class="aspect-square bg-surface-container rounded-full overflow-hidden mb-4 group-hover:scale-105 transition-transform">
+<img alt="Soda" class="w-full h-full object-cover" data-alt="Artisan craft soda being poured into a glass with sparkling bubbles and a lime wedge" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-F7klxOYXjQ_CFy1spjxUpcp7CZP07U_E7Bry1om99-hyxP1B0ybgINGgR6rpMAoJPRkqi1ZouHXPzp46SttSUt_oneX5wCwxwH1AaPV3TyK1V-pB2qEWV8ZZH0TbIs5fycEMAZIfQ98QcWNGxkAV6wKNL8bE-P61x3VI5OqZLQZG1wWC3MRykRybKd557bXXSRMGV1xZY532FumGMgOoFWMn40mfXetpA4C_qdfiDHpizieITOxzUiY1XgDHshZZKDCIoGN5Uoo"/>
+</div>
+<h4 class="font-headline font-black uppercase tracking-tighter">Craft Cola</h4>
+<p class="text-primary font-black">$4.00</p>
+</div>
+</div>
+</section>
+</main>
+<!-- Sticky Cart Bar (Glassmorphism) -->
+<div class="fixed bottom-8 left-1/2 -translate-x-1/2 w-[calc(100%-3rem)] max-w-md z-50">
+<div class="glass-nav rounded-full border border-white/40 px-6 py-4 flex items-center justify-between shadow-2xl">
+<div class="flex items-center gap-4">
+<div class="relative">
+<span class="material-symbols-outlined text-primary-container">shopping_bag</span>
+<span class="absolute -top-1 -right-1 bg-primary text-on-primary text-[10px] w-4 h-4 flex items-center justify-center rounded-full font-black">2</span>
+</div>
+<div>
+<p class="text-[10px] uppercase tracking-widest text-on-surface-variant font-bold leading-none">Your Board</p>
+<p class="text-lg font-headline font-black text-on-surface leading-none">$32.00</p>
+</div>
+</div>
+<button class="bg-gradient-to-br from-primary to-primary-container text-on-primary font-headline font-black px-6 py-2 rounded-full hover:scale-105 active:scale-95 transition-transform uppercase tracking-tighter text-xs">
+                View Cart
+            </button>
+</div>
+</div>
+<!-- Footer -->
+<footer class="bg-[#2f2f2e] dark:bg-[#1a1a19] text-[#afadac] w-full py-12 px-8">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-7xl mx-auto">
+<div class="md:col-span-1">
+<h2 class="text-3xl font-black text-[#ffffff] mb-4 font-headline">SIZZLE &amp; SLICE</h2>
+<p class="font-body text-sm uppercase tracking-widest leading-loose mb-6">ALL HEAT. NO FILLER. WE CRAFT FOOD FOR THE BOLD.</p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-white hover:text-[#ff5f00] cursor-pointer">public</span>
+<span class="material-symbols-outlined text-white hover:text-[#ff5f00] cursor-pointer">share</span>
+<span class="material-symbols-outlined text-white hover:text-[#ff5f00] cursor-pointer">mail</span>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-white font-bold uppercase tracking-widest text-sm mb-2">Company</h4>
+<a class="hover:text-[#ff5f00] underline decoration-2 underline-offset-4 font-label uppercase text-sm tracking-widest" href="#">Careers</a>
+<a class="hover:text-[#ff5f00] underline decoration-2 underline-offset-4 font-label uppercase text-sm tracking-widest" href="#">About Us</a>
+<a class="hover:text-[#ff5f00] underline decoration-2 underline-offset-4 font-label uppercase text-sm tracking-widest" href="#">Locations</a>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="text-white font-bold uppercase tracking-widest text-sm mb-2">Policy</h4>
+<a class="hover:text-[#ff5f00] underline decoration-2 underline-offset-4 font-label uppercase text-sm tracking-widest" href="#">Privacy Policy</a>
+<a class="hover:text-[#ff5f00] underline decoration-2 underline-offset-4 font-label uppercase text-sm tracking-widest" href="#">Terms of Service</a>
+<a class="hover:text-[#ff5f00] underline decoration-2 underline-offset-4 font-label uppercase text-sm tracking-widest" href="#">Nutrition Info</a>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-12 pt-12 border-t border-white/10 flex flex-col md:flex-row justify-between gap-4 text-[10px] uppercase tracking-[0.2em] font-bold">
+<p>© 2024 SIZZLE &amp; SLICE. ALL HEAT. NO FILLER.</p>
+<p>DESIGNED BY THE GOURMET PULSE</p>
+</div>
+</footer>
+</body></html>

@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SIZZLE &amp; SLICE | THE HOTTEST PIZZA IN TOWN</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@700;800;900&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "outline": "#787676",
+                        "outline-variant": "#afadac",
+                        "on-error": "#ffefee",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary": "#5c5b5b",
+                        "inverse-primary": "#fe5f00",
+                        "inverse-surface": "#0e0e0e",
+                        "on-primary": "#ffefea",
+                        "background": "#f9f6f5",
+                        "error-container": "#fb5151",
+                        "tertiary-container": "#ff9477",
+                        "surface-container-high": "#e4e2e1",
+                        "on-secondary-fixed": "#3f3f3f",
+                        "tertiary-dim": "#982400",
+                        "on-secondary": "#f5f2f1",
+                        "on-secondary-fixed-variant": "#5c5b5b",
+                        "error": "#b31b25",
+                        "secondary-fixed-dim": "#d6d4d3",
+                        "secondary-fixed": "#e4e2e1",
+                        "tertiary-fixed-dim": "#ff7d5a",
+                        "secondary-dim": "#504f4f",
+                        "primary-dim": "#8d3100",
+                        "primary": "#a13900",
+                        "primary-container": "#ff793e",
+                        "surface-tint": "#a13900",
+                        "surface-bright": "#f9f6f5",
+                        "on-error-container": "#570008",
+                        "primary-fixed-dim": "#fe5f00",
+                        "on-primary-fixed": "#000000",
+                        "surface": "#f9f6f5",
+                        "on-secondary-container": "#525151",
+                        "surface-container-highest": "#dfdcdc",
+                        "primary-fixed": "#ff793e",
+                        "tertiary-fixed": "#ff9477",
+                        "on-primary-container": "#431300",
+                        "tertiary": "#ad2a00",
+                        "secondary-container": "#e4e2e1",
+                        "surface-dim": "#d6d4d3",
+                        "on-tertiary-container": "#611400",
+                        "surface-variant": "#dfdcdc",
+                        "inverse-on-surface": "#9e9c9c",
+                        "on-tertiary-fixed": "#350700",
+                        "surface-container-low": "#f3f0ef",
+                        "on-tertiary-fixed-variant": "#701800",
+                        "on-surface-variant": "#5c5b5b",
+                        "on-tertiary": "#ffefec",
+                        "on-background": "#2f2f2e",
+                        "on-primary-fixed-variant": "#521900",
+                        "on-surface": "#2f2f2e",
+                        "surface-container": "#eae7e7",
+                        "error-dim": "#9f0519"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Epilogue"],
+                        "body": ["Plus Jakarta Sans"],
+                        "label": ["Plus Jakarta Sans"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .heat-gradient {
+            background: linear-gradient(135deg, #a13900 0%, #ff793e 100%);
+        }
+        .heat-shadow {
+            box-shadow: 0 12px 32px -8px rgba(161, 57, 0, 0.15);
+        }
+        .text-glow {
+            text-shadow: 0 0 20px rgba(255, 121, 62, 0.3);
+        }
+        .perspective-card {
+            perspective: 1000px;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-[100] bg-[#f9f6f5]/80 backdrop-blur-xl transition-all duration-300">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-6 py-4">
+<div class="text-2xl font-black italic text-[#a13900] tracking-tight font-headline">SIZZLE &amp; SLICE</div>
+<!-- Desktop Links -->
+<div class="hidden md:flex items-center gap-10">
+<a class="text-[#5c5b5b] font-bold uppercase tracking-widest text-xs hover:text-[#ff5f00] transition-colors duration-300" href="#">Menu</a>
+<a class="text-[#5c5b5b] font-bold uppercase tracking-widest text-xs hover:text-[#ff5f00] transition-colors duration-300" href="#">About</a>
+<a class="text-[#5c5b5b] font-bold uppercase tracking-widest text-xs hover:text-[#ff5f00] transition-colors duration-300" href="#">Locations</a>
+<a class="text-[#5c5b5b] font-bold uppercase tracking-widest text-xs hover:text-[#ff5f00] transition-colors duration-300" href="#">Contact</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="hidden md:flex items-center gap-2 font-headline font-black tracking-tighter uppercase text-[#ff5f00] transition-transform hover:scale-105 active:scale-95">
+                    Order Now
+                </button>
+<button class="md:hidden text-on-surface">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[921px] flex items-center overflow-hidden bg-surface">
+<div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 items-center gap-12 py-12">
+<div class="z-10 relative">
+<div class="inline-block px-4 py-1 bg-primary text-on-primary font-headline font-black text-xs uppercase tracking-widest mb-6 rounded-full">
+                        Wood-Fired Perfection
+                    </div>
+<h1 class="font-headline text-7xl md:text-8xl font-black tracking-tighter leading-[0.85] text-on-background mb-8 uppercase italic">
+                        THE HOTTEST <span class="text-primary block text-glow">PIZZA</span> IN TOWN
+                    </h1>
+<p class="text-on-surface-variant text-lg md:text-xl max-w-md mb-10 font-medium leading-relaxed">
+                        Forged in fire, sliced with precision. Premium ingredients meet high-octane flavor.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="heat-gradient text-on-primary px-10 py-5 rounded-full font-headline font-black uppercase tracking-wider text-lg transition-transform hover:scale-105 active:scale-95 heat-shadow">
+                            Order Now
+                        </button>
+<button class="bg-surface-container-highest text-on-surface px-10 py-5 rounded-full font-headline font-black uppercase tracking-wider text-lg transition-transform hover:scale-105 active:scale-95">
+                            View Menu
+                        </button>
+</div>
+</div>
+<div class="relative md:absolute md:-right-24 md:top-1/2 md:-translate-y-1/2 w-full max-w-3xl aspect-square">
+<div class="absolute inset-0 bg-primary-container rounded-full opacity-10 blur-[120px]"></div>
+<img alt="Sizzle &amp; Slice Pizza" class="w-full h-full object-contain rotate-12 drop-shadow-[0_35px_35px_rgba(161,57,0,0.4)] scale-110" data-alt="overhead close-up of a rustic pepperoni pizza with bubbling cheese and charred crust on a dark surface with fresh basil" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1rd-n76LGiAjO9t-yzEV6ZaA4fhQ_H94sKQu_hyJmOfSJSQdil29BvhMEVrxnq4wKwqGpCRmSZz6pPRW1wm1gStM33DTItKSTgvtIenjIr1gGPGXyleE1fgiHWf3SvgLjBxdo_WWKeARNyt6UUmoIHvRyNtdL4RC9ayOxKN2lWr1FQAbabjWlucbLRhKnPdk_41JwiA8h7TqtYFQPYu-2jvSwHqEvrgvf1m9lcJLRze_EjqMf7nMtSq6XCS94SeZo9uBe8x4wb4I"/>
+</div>
+</div>
+</section>
+<!-- Bento Gallery (Best Sellers) -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div>
+<h2 class="font-headline text-5xl font-black tracking-tighter uppercase mb-4">THE ALL-STARS</h2>
+<p class="text-on-surface-variant font-medium">Curated favorites that keep the fans coming back.</p>
+</div>
+<div class="flex gap-2">
+<div class="w-12 h-1.5 bg-primary rounded-full"></div>
+<div class="w-4 h-1.5 bg-outline-variant rounded-full opacity-30"></div>
+<div class="w-4 h-1.5 bg-outline-variant rounded-full opacity-30"></div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<!-- Pizza Highlight -->
+<div class="md:col-span-2 md:row-span-2 bg-surface-container-lowest rounded-xl overflow-hidden group perspective-card heat-shadow">
+<div class="relative h-full min-h-[400px]">
+<img alt="Signature Pizza" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="dramatic macro shot of melting mozzarella cheese pulling away from a pizza slice with vibrant tomato sauce" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCg26dg_yaI_otTPKcp0YfLLvHjKMk57zexrjt2N4XjNraL0SABuoM3C7bJwQttqzBrRVn2d7J7K1-R5ncZuaw2OsO7enNMGayBnZampucWTd3ZoP0qAgvTbGIJWafdkG2RX6EWsMf0WBT8GH1qIJV8fTox8cthENReohrezgu9UMUjSoftUtW_EStlur1U5xXUhKq5UiodQBF0bU1SU5EJNJi_Hdo-LvzRniyAlJAh7N2zCPZl5BQlelSde92hVvW_bdVoI-5rAQQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 p-8">
+<span class="bg-primary-container text-on-primary-container text-[10px] font-black uppercase tracking-[0.2em] px-3 py-1 rounded-full mb-4 inline-block">Best Seller</span>
+<h3 class="text-on-primary font-headline text-4xl font-black tracking-tighter mb-2">VOLCANO PEPPERONI</h3>
+<p class="text-outline-variant text-sm mb-6 max-w-xs">Double-smoked pepperoni, spicy honey drizzle, and our signature ghost pepper infused crust.</p>
+<button class="bg-white text-on-background font-headline font-black text-xs uppercase tracking-widest px-6 py-3 rounded-full hover:bg-primary hover:text-white transition-colors">Add to Cart - $18</button>
+</div>
+</div>
+</div>
+<!-- Burger Highlight -->
+<div class="md:col-span-2 bg-surface-container-lowest rounded-xl overflow-hidden group border border-outline-variant/10">
+<div class="flex h-full min-h-[250px]">
+<div class="p-8 w-1/2 flex flex-col justify-center">
+<h3 class="font-headline text-2xl font-black tracking-tighter mb-2 uppercase">SMASH ENGINE BURGER</h3>
+<p class="text-on-surface-variant text-xs mb-4">Triple-stacked wagyu, sharp cheddar, and engine sauce.</p>
+<div class="text-primary font-black text-xl mb-4">$14.99</div>
+<button class="text-on-background font-black text-xs uppercase tracking-widest flex items-center gap-2 group/btn">
+                                    Quick Add 
+                                    <span class="material-symbols-outlined text-sm transition-transform group-hover/btn:translate-x-1" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<div class="w-1/2 relative overflow-hidden">
+<img alt="Smash Burger" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="gourmet double smash burger with melted cheese and fresh pickles on a glossy brioche bun with dramatic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBoA3eAFIpliw2E4rlKcVoC68-KT5MQDxvR0da2MgLX169Df_Kf5Etb_es5j92BnuWtZZCQtCmShI8hULAF84NnWfry58vMxobf6sVdhcdYxdwhvfu5zkLi9jrSK4b6icomQ1x4eiR5blzF5uPYwuLYZggAeT18slz_deM5NUf-Gpg6ihpi59B-q7rKLucs8hNqXd22krTNOorvZgNpRlSiccVT9Z16wpXn6DtQc67Da74M3iiNd99jMo55XkT2XTLUPTbB--Wov9I"/>
+</div>
+</div>
+</div>
+<!-- Fries Highlight -->
+<div class="md:col-span-1 bg-surface-container-lowest rounded-xl overflow-hidden group border border-outline-variant/10">
+<div class="p-6">
+<div class="relative aspect-square mb-4 rounded-lg overflow-hidden">
+<img alt="Truffle Fries" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="crispy golden french fries in a modern paper cone with coarse sea salt and rosemary garnish" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOCcu7kWkQ0aXjkmtdFXDy9WqkpHZH9qVPG5cSV5W22J11wwh9H3F8LSVFcgW9SyyII-_yX9kx_fb4qcK_JrnWaP3HrFhsqxy-P6-wIXWHOSrXP8XchbH5tWmUaeMcNj7btUE-BSUYfE-ncdgyFJ2XsOkx_7pPmSKLA1IUqqbWQXweYlQme0SkroWfjGzVouaISzUfappPVHO_x0hCFK0r0bt-m7uyWrmJ8axvbkQ9nQ41Dy8A6hDke5gAJTuH-cTERehGvhjROOU"/>
+</div>
+<h4 class="font-headline font-black text-lg uppercase tracking-tight">TRUFFLE KICK FRIES</h4>
+<p class="text-primary font-black">$7.50</p>
+</div>
+</div>
+<!-- Side Highlight -->
+<div class="md:col-span-1 bg-primary rounded-xl overflow-hidden group flex flex-col justify-center items-center p-6 text-center text-on-primary">
+<span class="material-symbols-outlined text-5xl mb-4" data-icon="local_fire_department" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+<h4 class="font-headline font-black text-xl uppercase mb-2">STAY HEATED</h4>
+<p class="text-on-primary/70 text-sm mb-6">Join our heat rewards for free deliveries.</p>
+<button class="bg-on-primary text-primary font-headline font-black text-xs uppercase tracking-widest px-6 py-3 rounded-full hover:bg-on-primary-container hover:text-white transition-colors">Join Now</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Promo Banner -->
+<section class="py-12 bg-surface">
+<div class="max-w-7xl mx-auto px-6">
+<div class="relative overflow-hidden rounded-3xl heat-gradient px-8 py-16 md:px-20 md:py-24 text-on-primary flex flex-col md:flex-row items-center justify-between gap-12">
+<div class="absolute top-0 right-0 w-64 h-64 bg-white/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2"></div>
+<div class="z-10 text-center md:text-left">
+<h2 class="font-headline text-5xl md:text-7xl font-black tracking-tighter uppercase mb-4 leading-none">
+                            20% OFF <br/>WEEKEND HEAT
+                        </h2>
+<p class="text-lg md:text-xl font-medium opacity-90 max-w-md">Use code <span class="font-black bg-on-primary text-primary px-3 py-1 rounded">SIZZLE20</span> for all orders over $40.</p>
+</div>
+<div class="z-10">
+<div class="w-32 h-32 md:w-48 md:h-48 border-4 border-dashed border-on-primary/30 rounded-full flex items-center justify-center rotate-12 transition-transform hover:rotate-45 duration-700 cursor-pointer">
+<span class="font-headline font-black text-3xl text-center leading-none">LIMITED<br/>DEAL</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Reviews Section -->
+<section class="py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-6 text-center">
+<div class="mb-16">
+<h2 class="font-headline text-5xl font-black tracking-tighter uppercase mb-4">THE WORD ON THE STREET</h2>
+<div class="flex justify-center gap-1">
+<span class="material-symbols-outlined text-primary" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Review 1 -->
+<div class="bg-surface-container p-10 rounded-2xl text-left border-b-4 border-primary/20">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-outline-variant/30">
+<img alt="Marcus K." class="w-full h-full object-cover" data-alt="portrait of a stylish young man smiling in a trendy urban setting with soft natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvMa9ybqDYQR57m2jiPW-kfISvB2cLI-ISrYo5l8MUENAaqOU_gldj-avRzfCVA9WBv7vg2T2eEETUgUUb2i46sXc6XL5dxI3cTS8lj_WmEJKqdsJ2X1qE4toPS7XLYJKGXwPYsRE5WwsizLm2Kb9uwqeVIA6tDcWiw8n3vUVdC-9YDtZ1zacqGP-CrP1LCVH8Tjy51wSchiH3Pcb2GxdCrwBEqPLV_DE752JEjrw7WWpQXuxME5LTIf4hGuAFro6alaDP1E9RZ0M"/>
+</div>
+<div>
+<h4 class="font-bold">Marcus K.</h4>
+<p class="text-xs text-on-surface-variant font-black uppercase tracking-widest">Food Critic</p>
+</div>
+</div>
+<p class="text-on-surface italic leading-relaxed font-medium">"The crust density is elite. You can tell they use aged dough. That ghost pepper kick on the Volcano pizza is actually perfect—not just heat, but flavor."</p>
+</div>
+<!-- Review 2 -->
+<div class="bg-on-background p-10 rounded-2xl text-left text-on-secondary">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-outline-variant/30">
+<img alt="Sarah J." class="w-full h-full object-cover" data-alt="portrait of a young woman with a thoughtful expression in a bright minimalist indoor environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrke7IUBDyaKSzt1qmQwLK9xz49EWrrNSNaCpuo7T8MIQnUaGBwPfDm8S1JRhkVC0nWKZRmsqnwgURz26KuGPeld7Dov-fTmLZEqtWG8pXborSv1MfmWuRU-KkvdgXw4GY85tVORFjf-xCyaeHLllrfll3LrSFod5SHMpf7b8cEUKk52GNuGjJAKkHeWtKZxaHpQKNECIDlitD1IjsVubRW8auxsWSGZq-7p2GYHl1U87TlnF8_5Lxm_svmyh525XHshNdQHyOGqE"/>
+</div>
+<div>
+<h4 class="font-bold text-white">Sarah J.</h4>
+<p class="text-xs text-outline-variant font-black uppercase tracking-widest">Burger Enthusiast</p>
+</div>
+</div>
+<p class="italic leading-relaxed font-medium opacity-80">"Best burger in the city, hands down. The smash technique they use creates the most incredible crust on the patties. And those truffle fries? Illegal."</p>
+</div>
+<!-- Review 3 -->
+<div class="bg-surface-container p-10 rounded-2xl text-left border-b-4 border-primary/20">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-outline-variant/30">
+<img alt="Leo R." class="w-full h-full object-cover" data-alt="portrait of a smiling man with a beard wearing casual clothing in a sun-drenched outdoor plaza" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-q1B25eOWPseddcAmNM-X8T5SkPGGVhKMzXzyRB5Vnn4RyNo1W5iDskJoPak9BvOCEOCFmgPQYO1mRDNvelZB-CP6Rxw34ZvjjCgmgYSjPtqNFznzq648H5r9RIEUSKQbwgrdjBCHJiHzU1w0hunSee9BsoKAK_vLU2UNqXqa4DoHThHdMQA9zG4ELrerinjntYntOUycRKBF68yqdCgmDPaCdQWk7-Gskkai14wdhpo1dM5nFi_Pbq17j_BtF6wPnzmgWHjjF_g"/>
+</div>
+<div>
+<h4 class="font-bold">Leo R.</h4>
+<p class="text-xs text-on-surface-variant font-black uppercase tracking-widest">Neighborhood Regular</p>
+</div>
+</div>
+<p class="text-on-surface italic leading-relaxed font-medium">"Finally, a place that delivers pizza that's still crispy. The branding is cool, but the food is why I order from here three times a week."</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#2f2f2e] text-[#ff793e] w-full py-12 px-8 font-['Plus_Jakarta_Sans'] text-sm uppercase tracking-widest">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12 max-w-7xl mx-auto">
+<div>
+<div class="text-3xl font-black text-[#ffffff] mb-4 font-headline italic tracking-tighter">SIZZLE &amp; SLICE</div>
+<p class="text-[#afadac] normal-case tracking-normal max-w-xs mb-8">Elevating the fast-food game with wood-fired mastery and premium wagyu. No fillers, just fire.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-[#afadac]/20 flex items-center justify-center hover:bg-primary hover:text-white transition-all" href="#"><span class="material-symbols-outlined" data-icon="share">share</span></a>
+<a class="w-10 h-10 rounded-full border border-[#afadac]/20 flex items-center justify-center hover:bg-primary hover:text-white transition-all" href="#"><span class="material-symbols-outlined" data-icon="favorite">favorite</span></a>
+<a class="w-10 h-10 rounded-full border border-[#afadac]/20 flex items-center justify-center hover:bg-primary hover:text-white transition-all" href="#"><span class="material-symbols-outlined" data-icon="location_on">location_on</span></a>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-8">
+<div class="flex flex-col gap-4">
+<h5 class="text-white font-black mb-2">Explore</h5>
+<a class="text-[#afadac] hover:text-[#ff5f00] underline decoration-2 underline-offset-4 transition-opacity" href="#">Menu</a>
+<a class="text-[#afadac] hover:text-[#ff5f00] underline decoration-2 underline-offset-4 transition-opacity" href="#">About</a>
+<a class="text-[#afadac] hover:text-[#ff5f00] underline decoration-2 underline-offset-4 transition-opacity" href="#">Careers</a>
+<a class="text-[#afadac] hover:text-[#ff5f00] underline decoration-2 underline-offset-4 transition-opacity" href="#">Locations</a>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="text-white font-black mb-2">Support</h5>
+<a class="text-[#afadac] hover:text-[#ff5f00] underline decoration-2 underline-offset-4 transition-opacity" href="#">Privacy Policy</a>
+<a class="text-[#afadac] hover:text-[#ff5f00] underline decoration-2 underline-offset-4 transition-opacity" href="#">Terms of Service</a>
+<a class="text-[#afadac] hover:text-[#ff5f00] underline decoration-2 underline-offset-4 transition-opacity" href="#">Nutrition Info</a>
+<a class="text-[#afadac] hover:text-[#ff5f00] underline decoration-2 underline-offset-4 transition-opacity" href="#">Contact</a>
+</div>
+</div>
+<div>
+<h5 class="text-white font-black mb-6">STAY IN THE HEAT</h5>
+<div class="flex bg-[#1a1a19] p-2 rounded-full">
+<input class="bg-transparent border-none focus:ring-0 text-white flex-1 px-4 text-xs font-black placeholder:text-[#afadac]" placeholder="YOUR EMAIL" type="email"/>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-headline font-black text-xs transition-transform active:scale-95">GO</button>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-20 pt-8 border-t border-[#afadac]/10 flex flex-col md:flex-row justify-between items-center gap-4">
+<div class="text-[#afadac]">© 2024 SIZZLE &amp; SLICE. ALL HEAT. NO FILLER.</div>
+<div class="flex gap-8">
+<span class="text-white font-bold">ENGLISH</span>
+<span class="text-[#afadac]">USD ($)</span>
+</div>
+</div>
+</footer>
+</body></html>
