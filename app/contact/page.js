@@ -1,7 +1,12 @@
+"use client";
+
+import { useCart } from "../components/cart-provider";
 import { SiteShell } from "../components/site-shell-v2";
 import { contactPage } from "../data/site-content";
 
 export default function ContactPage() {
+  const { addItem, items } = useCart();
+
   return (
     <SiteShell activePath="/contact">
       <main className="page-wrap inner-page">
@@ -30,7 +35,7 @@ export default function ContactPage() {
           <div className="contact-art">
             <img src={contactPage.heroImage} alt="Pizza for delivery" className="hero-image" />
             <div className="glass-card">
-              <div className="heat-icon">✦</div>
+              <div className="heat-icon">+</div>
               <div>
                 <strong>{contactPage.heroBadgeTitle}</strong>
                 <p>{contactPage.heroBadgeText}</p>
@@ -44,21 +49,37 @@ export default function ContactPage() {
             <article className="order-panel">
               <h2>Build Your Order</h2>
               <div className="order-list">
-                {contactPage.orderItems.map((item) => (
-                  <div key={item.name} className="order-row">
-                    <img src={item.image} alt={item.name} className="order-thumb" />
-                    <div className="order-copy">
-                      <div className="price-row">
-                        <h3>{item.name}</h3>
-                        <strong>{item.price}</strong>
+                {contactPage.orderItems.map((item) => {
+                  const isInCart = items.some((entry) => entry.key === item.key);
+
+                  return (
+                    <div key={item.name} className="order-row">
+                      <img src={item.image} alt={item.name} className="order-thumb" />
+                      <div className="order-copy">
+                        <div className="price-row">
+                          <h3>{item.name}</h3>
+                          <strong>{item.price}</strong>
+                        </div>
+                        <p>{item.description}</p>
                       </div>
-                      <p>{item.description}</p>
+                      <button
+                        type="button"
+                        className={isInCart ? "order-toggle active" : "order-toggle"}
+                        onClick={() =>
+                          addItem({
+                            key: item.key,
+                            itemName: item.name,
+                            label: item.label,
+                            amount: item.amount,
+                            quantity: 1
+                          })
+                        }
+                      >
+                        {isInCart ? "✓" : "+"}
+                      </button>
                     </div>
-                    <button type="button" className={item.active ? "order-toggle active" : "order-toggle"}>
-                      {item.active ? "✓" : "+"}
-                    </button>
-                  </div>
-                ))}
+                  );
+                })}
               </div>
             </article>
 
@@ -108,37 +129,6 @@ export default function ContactPage() {
               </form>
             </article>
           </div>
-
-          <aside className="cart-panel">
-            <div className="cart-head">
-              <h2>Your Cart</h2>
-              <span>1 Item</span>
-            </div>
-            <div className="cart-line">
-              <div>
-                <strong>1x 3 Piece Fried Chicken</strong>
-                <p>Mix style, fresh fried, hot and ready</p>
-              </div>
-              <span>$7.29</span>
-            </div>
-            <div className="cart-totals">
-              <div>
-                <span>Subtotal</span>
-                <strong>$7.29</strong>
-              </div>
-              <div>
-                <span>Delivery</span>
-                <strong>$4.00</strong>
-              </div>
-              <div className="cart-total">
-                <span>Total</span>
-                <strong>$11.29</strong>
-              </div>
-            </div>
-            <button type="button" className="btn btn-contrast">
-              Checkout
-            </button>
-          </aside>
         </section>
       </main>
     </SiteShell>

@@ -1,4 +1,5 @@
 import { Epilogue, Plus_Jakarta_Sans } from "next/font/google";
+import { CartProvider } from "./components/cart-provider";
 import "./globals.css";
 import "./design.css";
 
@@ -22,7 +23,9 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className={`${epilogue.variable} ${plusJakartaSans.variable}`}>{children}</body>
+      <body className={`${epilogue.variable} ${plusJakartaSans.variable}`}>
+        <CartProvider>{children}</CartProvider>
+      </body>
     </html>
   );
 }

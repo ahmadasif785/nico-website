@@ -16,7 +16,7 @@ export default function HomePage() {
             </h1>
             <p className="lead-copy">{homePage.hero.description}</p>
             <div className="action-row">
-              <Link href="/contact" className="btn btn-primary">
+              <Link href="/menu" className="btn btn-primary">
                 Order Online for Delivery
               </Link>
               <Link href="/menu" className="btn btn-secondary">
@@ -83,7 +83,7 @@ export default function HomePage() {
               </div>
 
               <div className="location-actions">
-                <Link href="/contact" className="btn btn-primary">
+                <Link href="/menu" className="btn btn-primary">
                   Order Online
                 </Link>
                 <Link href="/menu" className="btn btn-outline">
@@ -120,7 +120,7 @@ export default function HomePage() {
         <section className="shell reviews-section">
           <div className="reviews-heading">
             <h2 className="section-title">The Word On The Street</h2>
-            <div className="stars">?????</div>
+            <div className="stars">★★★★★</div>
           </div>
 
           <div className="review-grid">

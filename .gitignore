@@ -13,3 +13,5 @@ dist
 .next-dev*.log
 .next-dev*.err.log
 devserver.log
+
+.vercel

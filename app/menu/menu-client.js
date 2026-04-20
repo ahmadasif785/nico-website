@@ -1,6 +1,8 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useState } from "react";
+import Link from "next/link";
+import { useCart } from "../components/cart-provider";
 import { SiteShell } from "../components/site-shell-v2";
 import { menuPage } from "../data/site-content";
 
@@ -30,12 +32,7 @@ function cartItemKey(itemName, variantLabel, variantAmount) {
 export function MenuPageClient() {
   const [selectedOptions, setSelectedOptions] = useState({});
   const [quantities, setQuantities] = useState({});
-  const [cart, setCart] = useState([]);
-
-  const totalItems = useMemo(
-    () => cart.reduce((sum, item) => sum + item.quantity, 0),
-    [cart]
-  );
+  const { items, totalItems, addItem } = useCart();
 
   const handleSelectOption = (itemName, part) => {
     const formatted = splitPriceLabel(part);
@@ -72,7 +69,7 @@ export function MenuPageClient() {
     });
   };
 
-  const addToCart = (itemName) => {
+  const addToCartForItem = (itemName) => {
     const selected = selectedOptions[itemName];
 
     if (!selected) {
@@ -82,25 +79,12 @@ export function MenuPageClient() {
     const key = cartItemKey(itemName, selected.label, selected.amount);
     const quantity = quantities[key] ?? 1;
 
-    setCart((current) => {
-      const existing = current.find((item) => item.key === key);
-
-      if (existing) {
-        return current.map((item) =>
-          item.key === key ? { ...item, quantity: item.quantity + quantity } : item
-        );
-      }
-
-      return [
-        ...current,
-        {
-          key,
-          itemName,
-          label: selected.label,
-          amount: selected.amount,
-          quantity
-        }
-      ];
+    addItem({
+      key,
+      itemName,
+      label: selected.label,
+      amount: selected.amount,
+      quantity
     });
   };
 
@@ -148,12 +132,15 @@ export function MenuPageClient() {
                 <strong>{totalItems} item(s) added</strong>
               </div>
               <div className="menu-cart-items">
-                {cart.slice(0, 4).map((item) => (
+                {items.slice(0, 4).map((item) => (
                   <span key={item.key} className="menu-cart-pill">
                     {item.quantity}x {item.itemName} {item.label && `(${item.label})`}
                   </span>
                 ))}
               </div>
+              <Link href="/cart" className="btn btn-primary menu-cart-link">
+                View Cart
+              </Link>
             </div>
           </section>
         ) : null}
@@ -214,7 +201,11 @@ export function MenuPageClient() {
                             +
                           </button>
                         </div>
-                        <button type="button" className="btn btn-primary add-cart-btn" onClick={() => addToCart(item.name)}>
+                        <button
+                          type="button"
+                          className="btn btn-primary add-cart-btn"
+                          onClick={() => addToCartForItem(item.name)}
+                        >
                           Add to Cart
                         </button>
                       </div>

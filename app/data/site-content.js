@@ -356,23 +356,31 @@ export const contactPage = {
   ],
   orderItems: [
     {
+      key: "contact-cheese-pizza-medium",
       name: "Cheese Pizza",
       price: "Medium 10.00",
+      amount: "10.00",
+      label: "Medium",
       description: "Classic cheese pizza with rich sauce, melted cheese, and a crisp baked crust.",
       image:
         "https://images.pexels.com/photos/17932142/pexels-photo-17932142.jpeg?cs=srgb&dl=pexels-vafphotos-17932142.jpg&fm=jpg"
     },
     {
+      key: "contact-fried-chicken-3-piece-mix",
       name: "3 Piece Fried Chicken",
       price: "Mix 7.29",
+      amount: "7.29",
+      label: "Mix",
       description: "Crispy fried chicken made fresh with bold flavor and a golden crunchy finish.",
       image:
-        "https://images.pexels.com/photos/12118977/pexels-photo-12118977.jpeg?cs=srgb&dl=pexels-gonzalo-ruiz-204252201-12118977.jpg&fm=jpg",
-      active: true
+        "https://images.pexels.com/photos/12118977/pexels-photo-12118977.jpeg?cs=srgb&dl=pexels-gonzalo-ruiz-204252201-12118977.jpg&fm=jpg"
     },
     {
+      key: "contact-chicken-over-rice",
       name: "Chicken Over Rice",
       price: "13.99",
+      amount: "13.99",
+      label: "Platter",
       description: "Seasoned chicken served over rice with fresh salad and satisfying take away flavor.",
       image:
         "https://images.pexels.com/photos/10748639/pexels-photo-10748639.jpeg?cs=srgb&dl=pexels-fox-58267-10748639.jpg&fm=jpg"
