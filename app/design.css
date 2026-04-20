@@ -1423,6 +1423,37 @@ body {
   padding: 36px 0 46px;
 }
 
+.contact-page-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(340px, 520px);
+  align-items: center;
+  gap: clamp(40px, 6vw, 60px);
+  padding: 52px 0 36px;
+}
+
+.contact-page-copy {
+  display: grid;
+  gap: 20px;
+  align-content: center;
+  max-width: 560px;
+}
+
+.contact-page-title {
+  max-width: 7.2ch;
+}
+
+.contact-page-description {
+  max-width: 520px;
+}
+
+.contact-direct-compact {
+  margin: 4px 0 0;
+}
+
+.contact-form-panel {
+  width: 100%;
+}
+
 .contact-hero-points {
   display: grid;
   gap: 16px;
@@ -2076,6 +2107,7 @@ img {
   .about-hero-grid,
   .contact-hero,
   .contact-grid,
+  .contact-page-layout,
   .kitchen-grid,
   .burger-layout,
   .location-grid,
@@ -2254,6 +2286,20 @@ img {
 
   .contact-direct {
     margin: 16px 0 20px;
+  }
+
+  .contact-page-layout {
+    gap: 24px;
+    padding: 24px 0 8px;
+  }
+
+  .contact-page-copy {
+    max-width: none;
+    gap: 16px;
+  }
+
+  .contact-page-title {
+    max-width: none;
   }
 
   .contact-direct-item,
